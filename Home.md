@@ -4,11 +4,4 @@
 
 버전 2.0.3
 
-* [[CharExtensions]]
-* [[Choseong]]
-* [[EnumExtensions]]
-* [[HangulConstants]]
-* [[HangulSyllable]]
-* [[Jongseong]]
-* [[Josa]]
-* [[Jungseong]]
+* [[Bluehill.Hangul]]
